@@ -27,7 +27,7 @@
     { nome: "Casca", desc: "Garrafa térmica fictícia desenhada em canvas, que se abre em camadas conforme o scroll.", tags: ["Canvas", "CSS", "JavaScript", "GSAP"], code: GH + "casca", live: PAGES + "casca/" },
     { nome: "Comanda", desc: "Agentes de IA para atendimento de delivery: triagem, tool calling, guardrails, avaliação, API, chat de demonstração e fluxo n8n.", tags: ["Python", "LLM", "Agentes", "n8n"], code: GH + "comanda", live: PAGES + "comanda/" },
     { nome: "Cobalto", desc: "Loja de roupas fictícia em azul, com tecido simulado em tempo real (Verlet 3D em canvas, sem bibliotecas).", tags: ["Canvas", "Física", "CSS", "JavaScript"], code: GH + "cobalto", live: PAGES + "cobalto/" },
-    { nome: "Yume Sushi", desc: "Site responsivo e acessível de restaurante japonês, sem frameworks e com verificação automática.", tags: ["HTML", "CSS", "JavaScript"], code: GH + "Site_web", live: PAGES + "Site_web/" },
+    { nome: "Yume Sushi", desc: "Site responsivo e acessível de restaurante japonês, sem frameworks e com verificação automática.", tags: ["HTML", "CSS", "JavaScript"], code: GH + "site-institucional", live: PAGES + "site-institucional/" },
     { nome: "Sistema bancário", desc: "Console em Java com validação de CPF, BigDecimal para dinheiro e testes automatizados.", tags: ["Java 17", "Maven", "JUnit 5"], code: GH + "ProjetoFinal" },
     { nome: "Folha de pagamento", desc: "Modelo de funcionários com herança, classes abstratas e polimorfismo.", tags: ["Java 17", "Maven", "JUnit 5"], code: GH + "Trabalho" },
     { nome: "Janela de login", desc: "Tela de login em Swing com a senha guardada como hash PBKDF2 e sal aleatório.", tags: ["Java Swing", "Segurança", "JUnit 5"], code: GH + "java" },
